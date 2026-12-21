@@ -1,0 +1,184 @@
+
+/* ============================= */
+/* Main Background */
+/* ============================= */
+
+.stApp {
+    background-color: #17243D;
+    color: #F1F5F9;
+}
+
+/* Header */
+header[data-testid="stHeader"] {
+    background-color: #17243D;
+}
+
+/* ============================= */
+/* Sidebar */
+/* ============================= */
+
+[data-testid="stSidebar"] {
+    background-color: #142039 !important;
+    border-right: 1px solid #3B6383;
+}
+
+[data-testid="stSidebar"] * {
+    color: #F1F5F9 !important;
+}
+
+/* ============================= */
+/* Sidebar Country Filter */
+/* ============================= */
+
+/* Keep Country Widget Wrapper Transparent */
+.st-key-country_filter {
+    background: transparent !important;
+}
+
+/* Country Selectbox Main Control */
+.st-key-country_filter [data-baseweb="select"] > div {
+    background-color: #223653 !important;
+    border: 1px solid #3B6383 !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+/* Country Selectbox Value Area */
+.st-key-country_filter [data-baseweb="select"] > div > div {
+    background-color: transparent !important;
+}
+
+/* Country Selectbox Arrow Area */
+.st-key-country_filter [data-baseweb="select"] > div > div:last-child {
+    background-color: #223653 !important;
+}
+
+/* Country Text */
+.st-key-country_filter [data-baseweb="select"] span {
+    color: #F1F5F9 !important;
+    -webkit-text-fill-color: #F1F5F9 !important;
+}
+
+/* Country Arrow */
+.st-key-country_filter [data-baseweb="select"] svg {
+    fill: #F1F5F9 !important;
+    color: #F1F5F9 !important;
+}
+
+/* Country Dropdown */
+[data-baseweb="popover"] [role="listbox"] {
+    background-color: #223653 !important;
+}
+
+[data-baseweb="popover"] [role="option"] {
+    background-color: #223653 !important;
+    color: #F1F5F9 !important;
+}
+
+[data-baseweb="popover"] [role="option"]:hover {
+    background-color: #294967 !important;
+}
+
+/* ============================= */
+/* Sidebar Date Filter */
+/* ============================= */
+
+[data-testid="stSidebar"] [data-testid="stDateInput"] > div > div {
+    background-color: #223653 !important;
+    border: 1px solid #3B6383 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stDateInput"] input {
+    background-color: #223653 !important;
+    color: #F1F5F9 !important;
+    -webkit-text-fill-color: #F1F5F9 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stDateInput"] button {
+    background-color: #223653 !important;
+    color: #F1F5F9 !important;
+}
+
+/* Date Calendar */
+[data-baseweb="calendar"] {
+    background-color: #223653 !important;
+}
+
+[data-baseweb="calendar"] * {
+    color: #F1F5F9 !important;
+}
+
+/* ============================= */
+/* Dashboard Titles */
+/* ============================= */
+
+h1, h2, h3 {
+    color: #F1F5F9 !important;
+    font-weight: 700;
+}
+
+/* General Text */
+p, label {
+    color: #D5DFEC;
+}
+
+/* ============================= */
+/* KPI Cards */
+/* ============================= */
+
+[data-testid="stMetric"] {
+    background-color: #294967;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #3B6383;
+    border-left: 4px solid #5B9BD5;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* KPI Labels */
+[data-testid="stMetricLabel"] {
+    color: #D5DFEC !important;
+    font-weight: 600;
+}
+
+/* KPI Values */
+[data-testid="stMetricValue"] {
+    color: #FFFFFF !important;
+    font-weight: 800;
+}
+
+/* ============================= */
+/* Dataset Preview */
+/* ============================= */
+
+[data-testid="stTable"] {
+    background-color: #223653 !important;
+    border: 1px solid #3B6383;
+    border-radius: 12px;
+    padding: 8px;
+}
+
+[data-testid="stTable"] table {
+    background-color: #223653 !important;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+/* Table Header */
+[data-testid="stTable"] thead tr th {
+    background-color: #294967 !important;
+    color: #F1F5F9 !important;
+    border: 1px solid #3B6383 !important;
+}
+
+/* Table Cells */
+[data-testid="stTable"] tbody tr td {
+    background-color: #223653 !important;
+    color: #F1F5F9 !important;
+    border: 1px solid #3B6383 !important;
+}
+
+/* Divider */
+hr {
+    border-color: #3B6383;
+}
